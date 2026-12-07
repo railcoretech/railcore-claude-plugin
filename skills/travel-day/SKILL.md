@@ -5,7 +5,7 @@ description: Help a passenger on the day they travel on an Indian Railways train
 
 # Travel day with RailCore
 
-1. Ask for the 10-digit PNR if the person has not given it. Never repeat the full PNR back; say "PNR ending 789".
+1. Ask for the 10-digit PNR if the person has not given it.
 2. Call `check_pnr_status`. Tell the person, per passenger, the current status (CNF, RAC or WL) with coach and berth when allotted, and whether the chart is prepared.
 3. Call `get_live_train_status` for the PNR's train with `boarding_date` set to the PNR answer's `journey.boarding_date` and `station` set to `journey.from.code`. Do not use the train's start date: someone boarding on day 2 of the run would get the wrong run.
 4. Say where the train is now, how late it is, and the expected time and platform at the person's boarding station, with the `as_of` time. If the report is old, say so.
